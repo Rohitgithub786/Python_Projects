@@ -4,3 +4,5 @@ company = "Nvidia"
 investment = 2000
 
 print(f"{company}: ${investment:,}")
+
+print("I am learning Git and Github")
